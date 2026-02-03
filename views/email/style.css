@@ -1,0 +1,129 @@
+/* Base ------------------------------ */
+body {
+  width: 100% !important;
+  height: 100%;
+  margin: 0;
+  line-height: 1.4;
+  background-color: #f2f4f6;
+  color: #74787e;
+  -webkit-text-size-adjust: none;
+}
+
+a {
+  color: #55c57a;
+}
+
+/* Layout ------------------------------ */
+.email-wrapper {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #f2f4f6;
+}
+
+.email-content {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Masthead ----------------------- */
+.email-masthead {
+  padding: 25px 0;
+  text-align: center;
+  background: linear-gradient(to right, #7dd56f, #28b487);
+}
+
+.email-masthead_name {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffffff;
+  text-decoration: none;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.1);
+}
+
+/* Body ------------------------------ */
+.email-body {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+}
+
+.email-body_inner {
+  width: 570px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.content-cell {
+  padding: 35px;
+}
+
+/* Greeting */
+h1 {
+  margin-top: 0;
+  color: #2f3133;
+  font-size: 19px;
+  font-weight: bold;
+}
+
+p {
+  margin-top: 0;
+  color: #74787e;
+  font-size: 16px;
+  line-height: 1.5em;
+}
+
+p.sub {
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* Buttons ------------------------------ */
+.button {
+  display: inline-block;
+  background: linear-gradient(to right, #7dd56f, #28b487);
+  border-radius: 100px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  color: #ffffff !important;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+  padding: 14px 30px;
+  margin: 20px 0;
+  -webkit-text-size-adjust: none;
+  transition: all 0.3s;
+}
+
+.button:hover {
+  transform: translateY(-3px);
+}
+
+/* Footer ------------------------------ */
+.email-footer {
+  width: 570px;
+  margin: 0 auto;
+  padding: 0;
+  text-align: center;
+}
+
+.email-footer p {
+  color: #aeaeae;
+}
+
+/* Typography ------------------------------ */
+.paragraph {
+  margin-top: 0;
+  color: #74787e;
+  font-size: 16px;
+  line-height: 1.5em;
+  margin-bottom: 15px;
+}
+
+/* Utilities ------------------------------ */
+.align-center {
+  text-align: center;
+}
