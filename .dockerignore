@@ -1,0 +1,13 @@
+node_modules
+.parcel-cache
+public/dist
+dist
+.git
+.gitignore
+.eslintrc.json
+.prettierrc
+*.md
+*.map
+config.env
+.DS_Store
+dev-data/img
