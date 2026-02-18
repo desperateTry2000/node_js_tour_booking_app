@@ -64,6 +64,19 @@ A full-stack tour booking application built with Node.js, Express, MongoDB, and 
    
    Open http://localhost:4010 in your browser
 
+## Docker
+
+Alternatively, run the app in a Docker container:
+
+```bash
+npm run docker:build    # Build the image
+npm run docker:run      # Start the container
+npm run docker:logs     # Watch the logs
+npm run docker:stop     # Stop and clean up
+```
+
+A production-optimized Dockerfile is also available (`Dockerfile.prod`) with multi-stage builds and minimal image size.
+
 ## Available Scripts
 
 - `npm start` - Run both server and client in development mode
@@ -71,6 +84,10 @@ A full-stack tour booking application built with Node.js, Express, MongoDB, and 
 - `npm run dev:js` - Run only Parcel in watch mode
 - `npm run build:js` - Build client-side JavaScript for production
 - `npm run start:prod` - Run in production mode
+- `npm run docker:build` - Build Docker image
+- `npm run docker:run` - Run Docker container
+- `npm run docker:stop` - Stop Docker container
+- `npm run docker:logs` - View Docker container logs
 
 ## Project Structure
 
