@@ -17,6 +17,10 @@
     "dev:server": "nodemon server.js",
     "start": "concurrently \"npm run dev:js\" \"npm run dev:server\"",
     "start:prod": "NODE_ENV=production nodemon server.js",
+    "docker:build": "docker build -t natours .",
+    "docker:run": "docker run -d -p 4010:4010 --env-file config.env --name natours-dev natours",
+    "docker:stop": "docker stop natours-dev && docker rm natours-dev",
+    "docker:logs": "docker logs -f natours-dev",
     "debug": "ndb server.js"
   },
   "author": "Jonas Schmedtmann",
@@ -62,6 +66,6 @@
     "prettier": "^1.17.0"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=18 <23"
   }
 }
