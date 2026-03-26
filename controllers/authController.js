@@ -23,9 +23,10 @@ const createSendToken = (user, statusCode, res) => {
     secure: false
   };
 
+  if (process.env.NODE_ENV === 'production') cookieOptions.secure = true;
+
   res.cookie('jwt', token, cookieOptions);
 
-  if (process.env.NODE_ENV === 'production') cookieOptions.secure = true;
   res.status(statusCode).json({
     status: 'success',
     data: {
