@@ -164,12 +164,12 @@ exports.getMonthlyPlan = catchAsync(async (req, res) => {
   });
 });
 
-exports.getToursWithin = catchAsync(async (req, res) => {
+exports.getToursWithin = catchAsync(async (req, res, next) => {
   const { distance, latlng, unit } = req.params;
   const [lat, lng] = latlng.split(',');
   const radius = unit === 'mi' ? distance / 3963.2 : distance / 6378.1;
   if (!lat || !lng) {
-    return new AppError('Please provide lat and lng', 400);
+    return next(new AppError('Please provide lat and lng', 400));
   }
   const tours = await Tour.find({
     startLocation: { $geoWithin: { $centerSphere: [[lng, lat], radius] } }

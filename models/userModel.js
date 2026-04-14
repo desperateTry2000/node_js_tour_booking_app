@@ -57,9 +57,8 @@ userSchema.pre('save', async function() {
 });
 
 userSchema.pre('save', async function() {
-  if (!this.isModified('password') || this.isNew) {
-    this.passwordChangedAt = Date.now() - 1000;
-  }
+  if (!this.isModified('password') || this.isNew) return;
+  this.passwordChangedAt = Date.now() - 1000;
 });
 
 userSchema.pre(/^find/, async function() {
