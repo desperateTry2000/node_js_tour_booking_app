@@ -23,9 +23,10 @@ const createSendToken = (user, statusCode, res) => {
     secure: false
   };
 
+  if (process.env.NODE_ENV === 'production') cookieOptions.secure = true;
+
   res.cookie('jwt', token, cookieOptions);
 
-  if (process.env.NODE_ENV === 'production') cookieOptions.secure = true;
   res.status(statusCode).json({
     status: 'success',
     data: {
@@ -39,10 +40,9 @@ exports.signup = catchAsync(async (req, res, next) => {
   const newUser = await User.create({
     name: req.body.name,
     email: req.body.email,
-    role: req.body.role,
+    // role: req.body.role,
     password: req.body.password,
-    passwordConfirm: req.body.passwordConfirm,
-    passwordChangedAt: req.body.passwordChangedAt
+    passwordConfirm: req.body.passwordConfirm
   });
 
   const url = `${req.protocol}://${req.get('host')}/me`;
